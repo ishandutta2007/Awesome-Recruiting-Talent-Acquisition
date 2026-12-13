@@ -75,7 +75,7 @@ The **Applicant Tracking System (ATS) & Talent Acquisition software market** is 
 
 ## 🔓 Open-Source GitHub Projects
 
-| ⭐ Stars | 🏷️ Project | 📝 Description | 🔗 Link |
+| ⭐ GitHub_Stars | 🏷️ Project | 📝 Description | 🔗 Link |
 |---------|-----------|----------------|---------|
 | [![Frappe HR Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | **Frappe HR** (21.5k ⭐) | Open-source HR and payroll platform (GPL-3.0) with built-in recruitment/ATS, shift rostering, expense claims, and ERPNext integration. Part of the Frappe ecosystem; recruitment is one module among many. | [github.com/frappe/hrms](https://github.com/frappe/hrms) |
 | [![Horilla HR Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) | **Horilla HR** (3.2k ⭐) | Comprehensive open-source HRMS (LGPL-2.1) with a Recruitment module covering job posting through onboarding, pipeline board, and candidate management. Self-hosted via Docker or source; broader HR suite than standalone ATS. | [github.com/horilla/horilla-hr](https://github.com/horilla/horilla-hr) |
@@ -87,9 +87,9 @@ The **Applicant Tracking System (ATS) & Talent Acquisition software market** is 
 | [![Reqcore Stars](https://img.shields.io/github/stars/reqcore/reqcore?style=social&color=white)](https://github.com/reqcore/reqcore/stargazers) | **Reqcore** (420 ⭐) | Emerging open-source ATS with AI-assisted shortlisting; offers hosted and self-hosted options, AGPLv3 core with some cloud features commercially licensed. Free tier limits to one active role with unlimited applicants. | [github.com/reqcore/reqcore](https://github.com/reqcore/reqcore) |
 | [![Rannx Job Stars](https://img.shields.io/github/stars/rannx/rannX-Job?style=social&color=white)](https://github.com/rannx/rannX-Job/stargazers) | **Rannx Job** (180 ⭐) | WordPress plugin (GPL) turning a WordPress site into a careers site with built-in ATS: job postings, application forms, Kanban pipeline, interview scheduling, team roles, CSV/XLSX export. No paid add-ons. Best for orgs already on WordPress. | [github.com/rannx/rannX-Job](https://github.com/rannx/rannX-Job) |
 
-> **Sorting**: Table is sorted by **GitHub Stars (descending)** — most popular first.  
-> **Badge**: Each star badge links directly to the project's stargazers page.  
-> **Note**: Star counts are approximate as of March 2026; badges update dynamically.
+> **Sorting**: Table is sorted by **GitHub_Stars (descending)** — most popular first.  
+> **Badge**: Each Stars_Badge links directly to the project's stargazers page.  
+> **Note**: Stars_Counts are approximate as of March 2026; badges update dynamically.
 
 ### Additional Strong Open-Source Options
 
